@@ -1,7 +1,7 @@
 {
     "name": "netgen/ezchangeclass",
     "description": "This extension allows to change a content object's content class.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-only",
     "authors": [
         {
@@ -12,6 +12,7 @@
         "ezsystems/ezpublish-legacy-installer": "^2.0.4"
     },
     "extra": {
+        "exponential": { "status": "deprecated" },
         "ezpublish-legacy-extension-name": "ezchangeclass"
     }
 }

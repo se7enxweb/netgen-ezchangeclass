@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="netgen-ezchangeclass">
+    <metadata>
+        <name>netgen-ezchangeclass</name>
+        <version>2.0.1</version>
+        <status>deprecated</status>
+        <copyright>Copyright (C) netgen; Copyright (C) 2026 7x</copyright>
+        <license>see the LICENSE file</license>
+        <info_url>https://github.com/se7enxweb/netgen-ezchangeclass</info_url>
+    </metadata>
+</extension>
